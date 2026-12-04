@@ -88,7 +88,7 @@ ul.pt li{margin-bottom:5px}
 .mini.no{border-color:var(--mark);background:var(--mark-soft)}
 @media (prefers-reduced-motion:reduce){.bar i{transition:none}}
 </style>
-</head>
+<style>[hidden]{display:none!important}</style></head>
 <body>
 <div class="wrap">
   <header class="head">
@@ -690,7 +690,7 @@ ul.pt li{margin-bottom:5px}
     TABS.forEach(function(t){$('p-'+t).hidden=(t!==name);$('t-'+t).setAttribute('aria-selected',t===name?'true':'false');});
   }
   document.querySelectorAll('.tab').forEach(function(b){
-    b.addEventListener('click',function(){var n=b.getAttribute('data-tab');if(location.hash!=='#'+n)location.hash=n;else show(n);});
+    b.addEventListener('click',function(){var n=b.getAttribute('data-tab');show(n);try{history.replaceState(null,'','#'+n);}catch(e){}try{var p=$('p-'+n);if(p)p.scrollIntoView({block:'start'});window.scrollTo(0,0);}catch(e){}});
   });
   window.addEventListener('hashchange',function(){show(location.hash.slice(1));});
 
