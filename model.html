@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>نموذج بحث متكامل</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#F1F4EE;--card:#FFFFFF;--fg:#1D2B24;--mut:#5B6B62;--line:#D5DDD3;--accent:#2F6F4F;--accent-s:#DCEBE2;--mark:#B4432E;--mark-s:#F6E1DB;--note:#FFF4D6;--note-fg:#5A4500}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121A16;--card:#1A2520;--fg:#E6EEE8;--mut:#9DB0A5;--line:#2C3B34;--accent:#6FC49A;--accent-s:#20362B;--mark:#EE8A74;--mark-s:#3A2420;--note:#3A3217;--note-fg:#F0D98A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121A16;--card:#1A2520;--fg:#E6EEE8;--mut:#9DB0A5;--line:#2C3B34;--accent:#6FC49A;--accent-s:#20362B;--mark:#EE8A74;--mark-s:#3A2420;--note:#3A3217;--note-fg:#F0D98A;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Cairo,system-ui,sans-serif;font-size:16px;line-height:1.85;padding-block:16px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:860px;margin:0 auto}
+a{color:var(--accent)}
+.back{display:inline-block;margin-bottom:8px;font-size:14px}
+h1{font-size:26px;line-height:1.5;margin:4px 0 6px;text-wrap:balance}
+h2{font-size:20px;margin:26px 0 8px;text-wrap:balance}
+h3{font-size:16px;margin:16px 0 4px;color:var(--accent)}
+p{margin:6px 0}
+.lead{color:var(--mut)}
+.warn{background:var(--note);color:var(--note-fg);border-radius:10px;padding:10px 14px;margin:12px 0;font-size:15px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:6px 0 10px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
+.tabs button{flex:0 0 auto;font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:4px 14px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0}
+.tw{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;min-width:480px;font-size:15px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:right;vertical-align:top}
+th{background:var(--accent-s)}
+.tag{display:inline-block;font-size:12px;background:var(--accent-s);color:var(--accent);border-radius:6px;padding:0 8px}
+.tag.m{background:var(--mark-s);color:var(--mark)}
+.teach{border-right:4px solid var(--mark);background:var(--mark-s);border-radius:8px;padding:8px 12px;margin:10px 0;font-size:15px}
+.field{display:grid;grid-template-columns:150px 1fr;gap:4px 12px;border-bottom:1px dashed var(--line);padding:6px 0}
+.field b{color:var(--mut);font-weight:600}
+@media(max-width:520px){.field{grid-template-columns:1fr}}
+.panel[hidden]{display:none}
+.slide{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:8px 14px;margin:8px 0}
+.slide .n{color:var(--mut);font-size:13px}
+svg text{fill:var(--fg);font-family:Cairo,sans-serif;font-size:12px}
+.b1{fill:var(--mark)}.b2{fill:var(--accent)}
+ul{padding-inline-start:22px;margin:6px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="index.html">← رجوع للمنصة</a>
+<h1>نموذج بحث متكامل: من الخطة إلى العرض</h1>
+<p class="lead">مثال كامل لمجموعة من 5 طلاب، يمشي على المراحل الست الرسمية بالترتيب، لتتعلم منه شكل كل مرحلة وما يُنتَج فيها.</p>
+<div class="warn"><b>تنبيه مهم:</b> هذا نموذج تعليمي من إعدادي، وليس بحثًا قدّمه طلاب حقيقيون. الأسماء افتراضية. الأرقام عن الحوادث الحقيقية منقولة من مصادر مذكورة. أرقام المحاكاة محسوبة من افتراضات مكتوبة، وليست قياسات من شبكة حقيقية. الاستبيان الميداني لم يُنفَّذ في هذا النموذج، ولن نختلق نتائجه. اكتب بحثك أنت بأسلوبك ومصادرك.</div>
+
+<div class="tabs" role="tablist" id="tabs"></div>
+
+<!-- المرحلة 1 -->
+<section class="panel" id="s1">
+<h2>المرحلة 1: التهيئة وإعداد الخطة <span class="tag">15 درجة</span></h2>
+<p>هذا ما يُكتب في استمارة المتابعة الأولى بعد تحديد الموضوع، وقبل أي عمل ميداني.</p>
+<div class="card">
+<div class="field"><b>عنوان المشروع</b><span>كيف نحتوي هجوم برمجية فدية داخل شبكة مدرسة؟ دراسة تحليلية ومحاكاة بسيطة</span></div>
+<div class="field"><b>المجال</b><span>الأمن السيبراني والاستجابة للحوادث (مرتبط بدرس مراحل الاستجابة للحوادث في المنهج)</span></div>
+<div class="field"><b>السؤال الرئيسي</b><span>كيف يتغير عدد الأجهزة المصابة كلما تأخر الاحتواء، وهل يقلل تقسيم الشبكة الضرر؟</span></div>
+<div class="field"><b>نوع البحث</b><span>تحليلي: دراسة حالتين حقيقيتين موثقتين، ثم نموذج محاكاة مبسط بحسابات واضحة</span></div>
+<div class="field"><b>المنتج النهائي</b><span>بحث مشترك مع أبحاث فردية، وعرض تقديمي، ومن يريد يضيف نسخة ويب</span></div>
+</div>
+<h3>الأسئلة الفرعية وتوزيعها (طالب لكل سؤال)</h3>
+<div class="tw"><table><tr><th>الطالب</th><th>السؤال الفرعي</th><th>ناتجه الفردي</th></tr>
+<tr><td>الطالب 1</td><td>ما مراحل الاستجابة للحوادث وما ترتيبها، ولماذا يسبق الاحتواء الاستئصال؟</td><td>بحث من صفحتين عن الإطار النظري</td></tr>
+<tr><td>الطالب 2</td><td>ماذا حدث في هجوم WannaCry على هيئة الخدمات الصحية البريطانية وما الدروس؟</td><td>دراسة حالة 1</td></tr>
+<tr><td>الطالب 3</td><td>ماذا حدث لشركة ميرسك في هجوم NotPetya وكيف كانت الاستعادة؟</td><td>دراسة حالة 2</td></tr>
+<tr><td>الطالب 4</td><td>كيف ينتشر الهجوم في شبكة مسطحة وكيف نبني نموذج محاكاة له؟</td><td>النموذج والجدول</td></tr>
+<tr><td>الطالب 5</td><td>كيف يقلل تقسيم الشبكة الضرر، وما التوصيات لمدرسة؟</td><td>التحليل والتوصيات</td></tr></table></div>
+<h3>الخطة الزمنية</h3>
+<div class="tw"><table><tr><th>الجلسة</th><th>المطلوب قبل الجلسة</th></tr>
+<tr><td>1</td><td>استمارة المتابعة الأولى، والأسئلة، والتوزيع</td></tr>
+<tr><td>2</td><td>سجل المصادر وملخص كل طالب</td></tr>
+<tr><td>3</td><td>افتراضات النموذج ومسودة الجدول، بعد موافقة المعلم</td></tr>
+<tr><td>4</td><td>التحليل والنتائج والتوصيات</td></tr>
+<tr><td>5</td><td>النسخة الكاملة من البحث الفردي والمشترك</td></tr>
+<tr><td>6</td><td>العرض: 15 دقيقة، 3 دقائق لكل طالب</td></tr></table></div>
+<div class="teach"><b>ملاحظة المعلم على الخطة:</b> السؤال واسع. ركزوا على الاحتواء فقط ولا تتناولوا كل مراحل الاستجابة بالتفصيل. وحددوا من الآن أن أي رقم في المحاكاة افتراض معلن. ولا تبدؤوا أي عمل ميداني قبل اعتماد الخطة.</div>
+<h3>أسئلة ما قبل البدء (إجابات المجموعة)</h3>
+<ul><li>هل السؤال ممكن الإجابة عنه في الوقت المتاح؟ نعم، بعد حصره في الاحتواء.</li>
+<li>هل لكل طالب جزء واضح لا يتكرر؟ نعم، خمسة أسئلة فرعية.</li>
+<li>هل نحتاج بيانات من أشخاص؟ لا. الاستبيان اختياري ولم نحتج إليه، فلا موافقات مطلوبة.</li></ul>
+</section>
+
+<!-- المرحلة 2 -->
+<section class="panel" id="s2" hidden>
+<h2>المرحلة 2: جمع المادة العلمية <span class="tag">15 درجة</span></h2>
+<p>سجل المصادر: لكل مصدر نوعه، وما أخذناه منه، وهل راجعناه.</p>
+<div class="tw"><table><tr><th>المصدر</th><th>النوع</th><th>ما أخذناه</th></tr>
+<tr><td><a href="https://www.nao.org.uk/press-releases/investigation-wannacry-cyber-attack-and-the-nhs/" target="_blank" rel="noopener">مكتب التدقيق الوطني البريطاني (NAO)، تحقيق عن WannaCry والخدمات الصحية، 27 أكتوبر 2017</a></td><td><span class="tag">جهة رسمية</span></td><td>81 هيئة من 236 تأثرت على الأقل، وتحذيرات NHS Digital في مارس وأبريل 2017، وأكثر من 19 ألف موعد ملغى تقديريًا</td></tr>
+<tr><td><a href="https://securityaffairs.com/68227/security/maersk-notpetya-attack.html" target="_blank" rel="noopener">Security Affairs، نقلًا عن كلمة رئيس مجلس إدارة ميرسك في دافوس، يناير 2018</a></td><td><span class="tag m">موقع إخباري</span></td><td>إعادة تثبيت 45 ألف حاسوب و4 آلاف خادم خلال 10 أيام</td></tr>
+<tr><td>كتاب المنهج، درس الاستجابة للحوادث</td><td><span class="tag">المنهج</span></td><td>المراحل الست وترتيبها، والاحتواء قبل الاستئصال، وإمكانية تكرار المراحل</td></tr></table></div>
+<h3>كيف قيّمنا المصادر؟ (أربعة أسئلة)</h3>
+<ul><li>من الكاتب، وهل له صفة تتيح له الحديث؟ (جهة تدقيق حكومية، ومتحدث هو رئيس الشركة نفسها)</li>
+<li>متى نُشر؟ (2017 و2018، فهي أحداث قديمة نسبيًا ولا تصف الوضع اليوم)</li>
+<li>هل الرقم منسوب لصاحبه؟ (رقم ميرسك قول رئيس الشركة وليس تقريرًا مستقلًا، فنكتبه منسوبًا)</li>
+<li>هل يؤكده مصدر ثانٍ؟ (طلب المعلم مصدرًا ثانيًا لرقم ميرسك قبل الاعتماد النهائي)</li></ul>
+<h3>ملخص الطالب 2 (مثال على ملخص مصدر)</h3>
+<div class="card"><p>بحسب تقرير NAO، أُصيبت 81 هيئة على الأقل من أصل 236 في إنجلترا. وكانت NHS Digital قد أصدرت تنبيهات حرجة بالتحديث في مارس وأبريل 2017. ويذكر التقرير أن الأنظمة المصابة كانت غير محدَّثة أو غير مدعومة، وأن إدارة جدران الحماية المتصلة بالإنترنت كانت ستحمي حتى مع غياب التحديث.</p></div>
+<h3>سجل استخدام الذكاء الاصطناعي (إفصاح)</h3>
+<div class="tw"><table><tr><th>الطالب</th><th>الاستخدام</th><th>كيف تحققنا</th></tr>
+<tr><td>الطالب 4</td><td>طلب شرح لمصطلح «الشبكة المسطحة» بأسلوب مبسط</td><td>قارنا الشرح بما ورد في المنهج وصغنا التعريف بكلماتنا</td></tr>
+<tr><td>الطالب 1</td><td>طلب مراجعة لغوية لفقرة كتبها بنفسه</td><td>قرأ التعديلات ورفض ما غيّر المعنى</td></tr></table></div>
+<div class="teach"><b>ملاحظة المعلم:</b> ممتاز أنكم فرّقتم بين المصدر الرسمي والخبر. أضيفوا مصدرًا ثانيًا لرقم ميرسك، ولا تنقلوا رقمًا من أداة ذكاء اصطناعي دون العودة لأصله.</div>
+</section>
+
+<!-- المرحلة 3 -->
+<section class="panel" id="s3" hidden>
+<h2>المرحلة 3: التغذية الراجعة والتطبيق الميداني <span class="tag">15 درجة</span></h2>
+<p>بعد اعتماد المعلم للخطة، يبدأ التطبيق. في هذا النموذج التطبيق هو محاكاة بالحساب، وليس جمع بيانات من الناس.</p>
+<h3>افتراضات النموذج (مكتوبة قبل الحساب)</h3>
+<ol>
+<li>شبكة مدرسة من 20 جهازًا متصلة كلها ببعضها (شبكة مسطحة).</li>
+<li>يبدأ الهجوم بجهاز واحد مصاب عند الدقيقة 0.</li>
+<li>كل جهاز مصاب يُصيب جهازًا جديدًا كل 5 دقائق. <b>هذا افتراض نختاره ولم نقسه من شبكة حقيقية.</b></li>
+<li>يحدث الاحتواء عند الدقيقة T، فتُعزل كل الأجهزة المصابة وقتها ويتوقف الانتشار.</li>
+<li>في الحالة الثانية تُقسَّم الشبكة إلى 4 أجزاء من 5 أجهزة، ولا ينتقل الهجوم بين الأجزاء.</li>
+</ol>
+<h3>القاعدة الحسابية</h3>
+<p>عدد المصابين عند T = أصغر قيمة بين (حجم الشبكة أو الجزء) و 2 مرفوعة للأس (الجزء الصحيح من T ÷ 5).</p>
+<div class="tw"><table><tr><th>زمن الاحتواء T (دقيقة)</th><th>شبكة مسطحة (من 20)</th><th>النسبة</th><th>شبكة مقسمة (من 20)</th><th>النسبة</th></tr>
+<tr><td>1</td><td>1</td><td>5%</td><td>1</td><td>5%</td></tr>
+<tr><td>5</td><td>2</td><td>10%</td><td>2</td><td>10%</td></tr>
+<tr><td>10</td><td>4</td><td>20%</td><td>4</td><td>20%</td></tr>
+<tr><td>15</td><td>8</td><td>40%</td><td>5</td><td>25%</td></tr>
+<tr><td>20</td><td>16</td><td>80%</td><td>5</td><td>25%</td></tr>
+<tr><td>30</td><td>20</td><td>100%</td><td>5</td><td>25%</td></tr></table></div>
+<h3>اختبار حساسية الافتراض</h3>
+<p>غيّرنا معدل الانتشار لنرى مدى اعتماد النتيجة عليه. عند الدقيقة 15 في الشبكة المسطحة: لو كان الجهاز يُصيب جهازًا كل 10 دقائق فالمصابون 2، ولو كل 5 دقائق فالمصابون 8، ولو كل 2.5 دقيقة فالمصابون 20 (كل الشبكة).</p>
+<div class="teach"><b>ملاحظة المعلم:</b> جيد أنكم كتبتم الافتراضات أولًا. لا تقدموا رقم الدقيقة 5 على أنه حقيقة. هو افتراض، وتأثيره كبير كما بيّن اختبار الحساسية.</div>
+<h3>الاستبيان (اختياري)</h3>
+<p>فكرت المجموعة في استبيان لزملائها عن معرفتهم بالإبلاغ عن جهاز مشبوه، ثم قررت تأجيله. من يقرر تنفيذه يعتمد نموذج الاستبيان الرسمي بعد موافقة المعلم، ويعرض نتائجه الفعلية فقط.</p>
+</section>
+
+<!-- المرحلة 4 -->
+<section class="panel" id="s4" hidden>
+<h2>المرحلة 4: التحليل والنتائج والتوصيات <span class="tag">20 + 15 درجة</span></h2>
+<h3>رسم النتائج: الأجهزة المصابة حسب زمن الاحتواء</h3>
+<svg viewBox="0 0 420 220" role="img" aria-label="أعمدة تقارن عدد الأجهزة المصابة في الشبكة المسطحة والمقسمة عند الدقائق 5 و10 و15 و20 و30" style="width:100%;max-width:100%;height:auto">
+<line x1="40" y1="180" x2="410" y2="180" stroke="var(--line)"/>
+<g id="chart"></g>
+<rect x="60" y="6" width="12" height="12" class="b1"/><text x="78" y="16">شبكة مسطحة</text>
+<rect x="170" y="6" width="12" height="12" class="b2"/><text x="188" y="16">شبكة مقسمة</text>
+</svg>
+<h3>التحليل</h3>
+<ul>
+<li>في الشبكة المسطحة ينمو العدد بسرعة بعد الدقيقة 10: من 4 إلى 8 ثم 16، أي أن 5 دقائق إضافية قد تضاعف الضرر.</li>
+<li>التقسيم لا يمنع الإصابة الأولى، لكنه يضع سقفًا للضرر: 5 أجهزة كحد أقصى في النموذج مهما تأخر الاحتواء.</li>
+<li>قبل الدقيقة 15 لا فرق بين الحالتين، فالفائدة الكبرى للتقسيم تظهر مع التأخير.</li>
+</ul>
+<h3>ربط النتائج بالحالتين الحقيقيتين</h3>
+<p>لا نقول إن النموذج يفسر ما حدث، فالحوادث الحقيقية أعقد بكثير. لكنه يوافق الفكرة العامة: في WannaCry أُصيبت 81 هيئة من 236 على الأقل، وفي ميرسك احتاجت الاستعادة إلى إعادة تثبيت آلاف الأجهزة. كلما انتشر الضرر زادت كلفة الاستعادة.</p>
+<h3>التوصيات لمدرسة</h3>
+<ol>
+<li>وضع خطة استجابة مكتوبة وتحديد من يقرر العزل ومتى (مرحلة التحضير).</li>
+<li>تقسيم الشبكة إلى أجزاء، مثلًا معامل الحاسب منفصلة عن الإدارة.</li>
+<li>تحديث الأنظمة فور صدور التنبيهات الحرجة، فقد صدرت تنبيهات قبل WannaCry بشهرين تقريبًا.</li>
+<li>التدرب على الإبلاغ السريع عن أي جهاز مشبوه.</li>
+</ol>
+<h3>حدود البحث</h3>
+<ul><li>النموذج مبسط: لا يأخذ في الحسبان اختلاف الأجهزة أو برامج الحماية أو سلوك المستخدمين.</li>
+<li>معدل الانتشار افتراض، والنتائج تتغير بتغييره.</li>
+<li>الحالتان من 2017 ولا تمثلان كل الهجمات.</li></ul>
+<h3>تأمل المجموعة</h3>
+<p>تعلمنا أن الوقت هو العامل الأهم في الاحتواء، وأن كتابة الافتراضات تحمي البحث من المبالغة. وكنا سنختبر الاستبيان لو توفر وقت أطول.</p>
+<div class="teach"><b>ملاحظة المعلم:</b> التحليل مرتبط بالأرقام فعلًا، وهذا هو المطلوب. تأكدوا أن كل توصية تستند إلى نتيجة أو مصدر.</div>
+</section>
+
+<!-- المرحلة 5 -->
+<section class="panel" id="s5" hidden>
+<h2>المرحلة 5: المنتج النهائي للبحث <span class="tag">20 درجة</span></h2>
+<p>المنتج النهائي: مقدمة مشتركة، ثم أبحاث فردية (نحو صفحتين لكل طالب، وهنا مقتطفات قصيرة للتوضيح)، ثم خاتمة مشتركة، ثم المراجع. والمعلم يرد البحث بعد أسبوع من الجلسة 5 للتعديل.</p>
+<h3>المقدمة المشتركة</h3>
+<div class="card"><p>عندما يصيب برنامج فدية شبكة مدرسة يكون السؤال الأهم: كم دقيقة تأخرنا قبل العزل؟ يدرس بحثنا هذا السؤال بحالتين حقيقيتين موثقتين ونموذج حسابي بسيط، ويقدم توصيات عملية. بحث كل طالب يجيب عن جزء واحد من السؤال، ويجتمع في النهاية في حجة واحدة: الاحتواء السريع مع تقسيم الشبكة يقللان الضرر.</p></div>
+<h3>الأبحاث الفردية (مقتطفات)</h3>
+<div class="card"><b>الطالب 1: الإطار النظري</b><p>المراحل الست بالترتيب: التحضير، الاكتشاف، الاحتواء، الاستئصال، الاستعادة، الدروس المستفادة. يسبق الاحتواء الاستئصال لأننا نوقف انتشار الضرر أولًا ثم نزيل سببه. وقد تتكرر المراحل، فقد تكشف الاستعادة عن بقايا تهديد فنعود إلى الاحتواء.</p></div>
+<div class="card"><b>الطالب 2: حالة WannaCry</b><p>وقع الهجوم يوم 12 مايو 2017. أصاب 81 هيئة من 236 على الأقل في إنجلترا، وحوّلت 5 أقسام طوارئ المرضى، وقُدّر إلغاء أكثر من 19 ألف موعد. ويذكر التقرير أن الأنظمة المصابة كانت غير محدَّثة أو غير مدعومة. الدرس: التحضير والتحديث يسبقان الاستجابة.</p></div>
+<div class="card"><b>الطالب 3: حالة ميرسك</b><p>قال رئيس مجلس إدارة ميرسك في يناير 2018 إن الشركة أعادت تثبيت 45 ألف حاسوب و4 آلاف خادم خلال 10 أيام، وإن هذا كان يستغرق عادة نحو 6 أشهر. وتشير تقارير إلى توقعات بخسائر بين 200 و300 مليون دولار. الدرس: الاستعادة الكاملة مكلفة، والاحتواء المبكر يقلل حجمها.</p></div>
+<div class="card"><b>الطالب 4: النموذج</b><p>بنينا نموذجًا من 20 جهازًا بخمسة افتراضات معلنة. تظهر القاعدة الحسابية أن العدد يتضاعف كل 5 دقائق إلى أن يبلغ حجم الشبكة. ونبه اختبار الحساسية إلى أن النتيجة تعتمد كثيرًا على معدل الانتشار المفترض.</p></div>
+<div class="card"><b>الطالب 5: التحليل والتوصيات</b><p>عند التأخر 20 دقيقة أصيب 16 جهازًا في الشبكة المسطحة مقابل 5 في المقسمة. لذلك نوصي بالتقسيم، وبخطة استجابة مكتوبة، وبالتحديث السريع للأنظمة، وبالتدريب على الإبلاغ.</p></div>
+<h3>الخاتمة المشتركة</h3>
+<div class="card"><p>أظهر بحثنا أن الزمن هو العامل الحاسم في الاحتواء، وأن التقسيم يضع سقفًا للضرر. ونذكّر بحدود النموذج: افتراضاته معلنة وليست قياسات حقيقية، ولا يصلح للتنبؤ بشبكة بعينها. ويمكن لبحث لاحق أن يقيس زمن الإبلاغ الفعلي بعد موافقة المعلم.</p></div>
+<h3>المراجع</h3>
+<ul>
+<li>National Audit Office. Investigation: WannaCry cyber attack and the NHS. 27 October 2017. nao.org.uk</li>
+<li>Security Affairs. Maersk chair revealed its company reinstalled 45,000 PCs and 4,000 servers after NotPetya attack. 25 January 2018. securityaffairs.com</li>
+<li>كتاب البرمجة، الصف الثاني الثانوي: درس الاستجابة للحوادث.</li></ul>
+<h3>إقرار استخدام الذكاء الاصطناعي</h3>
+<div class="card"><p>استخدمنا أداة ذكاء اصطناعي لشرح مصطلح وللمراجعة اللغوية لفقرة واحدة. كل الأرقام تحققنا منها من المصادر الأصلية المذكورة، وكل التحليل والنتائج من عملنا.</p></div>
+<div class="teach"><b>أخطاء شائعة تجنبها هذا النموذج:</b> نسخ فقرات من مصدر دون نسبتها، رقم بلا مصدر، نتائج ميدانية مختلقة، توصيات لا تستند إلى نتيجة، وأبحاث فردية لا تلتقي في حجة مشتركة.</div>
+</section>
+
+<!-- المرحلة 6 -->
+<section class="panel" id="s6" hidden>
+<h2>المرحلة 6: العرض التقديمي <span class="tag">15 درجة</span></h2>
+<p>15 دقيقة للمجموعة، منها 3 دقائق لكل طالب. العرض بالباوربوينت اختياري. هذه خطة الشرائح.</p>
+<div class="slide"><span class="n">شريحة 1 · الطالب 1 · 3 دقائق</span><br><b>السؤال والأهمية</b><br>ما سؤال البحث؟ المراحل الست، ولماذا الاحتواء أولًا؟</div>
+<div class="slide"><span class="n">شريحة 2 · الطالب 2 · 3 دقائق</span><br><b>حالة WannaCry</b><br>81 من 236 هيئة، وتحذيرات سبقت الهجوم، والدرس.</div>
+<div class="slide"><span class="n">شريحة 3 · الطالب 3 · 3 دقائق</span><br><b>حالة ميرسك</b><br>45 ألف حاسوب و4 آلاف خادم في 10 أيام، وكلفة الاستعادة.</div>
+<div class="slide"><span class="n">شريحة 4 · الطالب 4 · 3 دقائق</span><br><b>النموذج</b><br>الافتراضات الخمسة والجدول، مع التنبيه أنها افتراضات.</div>
+<div class="slide"><span class="n">شريحة 5 · الطالب 5 · 3 دقائق</span><br><b>النتائج والتوصيات</b><br>رسم الأعمدة، والتوصيات الأربع، وحدود البحث.</div>
+<h3>نصائح العرض</h3>
+<ul><li>شريحة واحدة لكل طالب بكلمات قليلة وأرقام كبيرة، والشرح بالكلام.</li>
+<li>كل طالب يعرض جزءه ويعرف خلاصة بقية الأجزاء.</li>
+<li>تدرّبوا بالمؤقت مرة على الأقل قبل الموعد.</li></ul>
+<h3>أسئلة متوقعة من اللجنة</h3>
+<div class="card"><b>من أين جاء رقم الخمس دقائق؟</b><p>افتراض اخترناه ولم نقسه، ولذلك أجرينا اختبار الحساسية، وبيّن أن النتيجة تتغير كثيرًا بتغيره.</p></div>
+<div class="card"><b>هل النموذج يثبت أن التقسيم يحمي كل شبكة؟</b><p>لا. يوضح الفكرة في ظروف مبسطة. الشبكات الحقيقية أعقد وتحتاج اختبارًا فعليًا.</p></div>
+<div class="card"><b>لماذا لم تُجروا استبيانًا؟</b><p>الاستبيان اختياري، ولم يكن ضروريًا لسؤالنا. فضّلنا ألا نعرض بيانات لم نجمعها.</p></div>
+<div class="card"><b>ما الذي ستفعلونه لو عاد بكم الزمن؟</b><p>نضيف مصدرًا ثانيًا لكل رقم من البداية، ونجرب نموذجًا أقرب للواقع.</p></div>
+<h3>قائمة فحص ذاتية بحسب أوزان التقييم</h3>
+<div class="tw"><table><tr><th>المحور</th><th>الوزن</th><th>سؤال الفحص</th></tr>
+<tr><td>الإعداد والخطة</td><td>15</td><td>هل سؤالنا محدد وموزع على الأعضاء؟</td></tr>
+<tr><td>جمع المعلومات</td><td>15</td><td>هل لكل رقم مصدر موثوق وسجل مصادر؟</td></tr>
+<tr><td>التحليل</td><td>20</td><td>هل كل استنتاج مبني على بيانات أو مصدر؟</td></tr>
+<tr><td>النتائج</td><td>15</td><td>هل النتائج واضحة وحدودها معلنة؟</td></tr>
+<tr><td>المنتج النهائي</td><td>20</td><td>هل أبحاثنا الفردية تلتقي في حجة واحدة؟</td></tr>
+<tr><td>العرض</td><td>15</td><td>هل التزمنا بالوقت وعرف كل طالب جزء غيره؟</td></tr></table></div>
+<p class="lead">هذه قائمة للتحضير وليست تقييمًا رسميًا؛ التقييم من المعلم وفق المعايير المعتمدة.</p>
+</section>
+</div>
+<script>
+(function(){
+var names=['1 الخطة','2 المصادر','3 التطبيق','4 التحليل','5 المنتج','6 العرض'];
+var tabs=document.getElementById('tabs');
+names.forEach(function(n,i){var b=document.createElement('button');b.type='button';b.textContent=n;b.setAttribute('role','tab');b.onclick=function(){location.hash='s'+(i+1)};tabs.appendChild(b)});
+function show(){
+ var h=(location.hash||'#s1').slice(1);if(!/^s[1-6]$/.test(h))h='s1';
+ for(var i=1;i<=6;i++){document.getElementById('s'+i).hidden=('s'+i)!==h}
+ [].forEach.call(tabs.children,function(b,i){b.setAttribute('aria-selected',String('s'+(i+1)===h))});
+ window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',show);show();
+// chart
+var T=[5,10,15,20,30],F=[2,4,8,16,20],S=[2,4,5,5,5],g=document.getElementById('chart'),NS='http://www.w3.org/2000/svg';
+function mk(t,a,tx){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(tx!=null)e.textContent=tx;g.appendChild(e)}
+T.forEach(function(t,i){var x=60+i*70;
+ mk('rect',{x:x,y:180-F[i]*7,width:24,height:F[i]*7,'class':'b1'});
+ mk('rect',{x:x+26,y:180-S[i]*7,width:24,height:S[i]*7,'class':'b2'});
+ mk('text',{x:x+25,y:196,'text-anchor':'middle'},t+' د');
+ mk('text',{x:x+12,y:174-F[i]*7,'text-anchor':'middle'},F[i]);
+ mk('text',{x:x+38,y:174-S[i]*7,'text-anchor':'middle'},S[i]);
+});
+mk('text',{x:210,y:214,'text-anchor':'middle'},'زمن الاحتواء بالدقائق');
+})();
+</script>
+</body>
+</html>
